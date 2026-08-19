@@ -42,6 +42,8 @@ Bu notebook'un adım adım kullanımını şu videoda anlattım 👇
 
 ### 🚀 Nasıl çalıştırılır?
 
+[![Google Colab'da Aç](https://img.shields.io/badge/Google_Colab-Calistir-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/DDYapayZeka/Google-Colab-Workflow/blob/main/Stable_Audio_3_DD_YZ.ipynb)
+
 Stable Audio 3 modelleri **gated** (erişim izni gerekiyor). Ücretsiz ama onay şart:
 
 1. **Lisansı kabul et:** https://huggingface.co/stabilityai/stable-audio-3-small-music
