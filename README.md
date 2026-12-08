@@ -1,115 +1,60 @@
-# Google-Colab-Workflow
+<div align="center">
+  <a href="https://www.youtube.com/@derinedaliyoruzyapayzeka" target="_blank">
+    <img src="https://yt3.googleusercontent.com/r7n1HohTCs7Voxu6VYAwkiHKHtU0bqUjlAVCCzVMhyxyGbiPlFjWMzJluMccIQZQtciq-Y-bOQ=s900-c-k-c0x00ffffff-no-rj" width="104" alt="Derine Dalıyoruz: Yapay Zeka Logo" />
+  </a>
+  <h1>🚀 Google-Colab-Workflow</h1>
+  <p><b>Sansürsüz, açık kaynak ve ücretsiz yapay zeka iş akışları</b> — Kendi bilgisayarında güçlü GPU olmayanlar için Google Colab'in ücretsiz GPU'larında çalışan hazır notebook koleksiyonu.</p>
+  <p>
+    <a href="https://www.youtube.com/@derinedaliyoruzyapayzeka?sub_confirmation=1">
+      <img src="https://img.shields.io/badge/YouTube-Derine%20Dal%C4%B1yoruz%3A%20Yapay%20Zeka-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube Abone Ol" />
+    </a>
+    <a href="https://github.com/DDYapayZeka">
+      <img src="https://img.shields.io/badge/GitHub-DDYapayZeka-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    </a>
+    <img src="https://img.shields.io/badge/Maliyet-0_TL_(Colab_T4)-2ea44f?style=for-the-badge" alt="Ücretsiz T4 GPU" />
+  </p>
+</div>
 
-**Sansursuz, lokal, ücretsiz yapay zeka iş akışları** — Google Colab'in ücretsiz GPU'larında çalışan, kendi bilgisayarında GPU olmayanlar için hazırlanmış notebook'lar.
-
-> **Derine Dalıyoruz: Yapay Zeka** kanalının Colab koleksiyonu. Her notebook, sıfır maliyetle çalışacak şekilde tasarlandı.
-
-[![YouTube](https://img.shields.io/badge/YouTube-Abone_Ol-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@derinedaliyoruzyapayzeka?sub_confirmation=1)
-[![GitHub](https://img.shields.io/badge/GitHub-DDYapayZeka-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DDYapayZeka)
-[![License](https://img.shields.io/badge/lisans-MIT-blue?style=for-the-badge)](LICENSE)
-
----
-
-## İçindekiler
-
-| Notebook | Açıklama |
-|---|---|
-| [`Stable_Audio_3_DD_YZ.ipynb`](Stable_Audio_3_DD_YZ.ipynb) | Stability AI **Stable Audio 3** ile metinden müzik üretimi (ücretsiz T4 GPU) |
-| [`Steppe_Upscaler_DD_YZ.ipynb`](Steppe_Upscaler_DD_YZ.ipynb) | **Steppe AI** ile tek adımda 2x / 4x görsel büyütme ve 2x çözünürlük + 2x FPS video upscale (ücretsiz T4 GPU, token gerekmez) |
-
----
-
-## 🌾 Steppe AI — 2x / 4x Görsel & Video Upscaler
-
-**[ComfyUI-Steppe](https://github.com/tensorforger/ComfyUI-Steppe)** üretken latent upscaler modelini ComfyUI veya Google Drive bağlantısı gerekmeden doğrudan Google Colab'in **ücretsiz T4 GPU**'sunda çalıştırır. Bilgisayarınızdan görsel veya videonuzu seçip tek tıkla 2x/4x büyütebilir, videolarda hem çözünürlüğü hem FPS'yi 2 katına çıkarabilirsiniz.
-
-| Özellik | Değer |
-|---|---|
-| Modeller | `Steppe-Flux.2` (200M / 20M) + `Steppe-Wan2.1` (200M / 20M) |
-| Görsel Çıktı | 2x veya 4x (zincirli 2x → 2x) kayıpsız PNG + Önce/Sonra karşılaştırma |
-| Video Çıktı | 2x çözünürlük ve/veya 2x FPS MP4 (orijinal ses korunur) |
-| Token / Drive | Gerekmez (tüm modeller açık lisanslı, doğrudan bilgisayardan yükle & indir) |
-| Donanım | Colab ücretsiz T4 GPU yeterli |
-
-### 🚀 Nasıl çalıştırılır?
-
-[![Google Colab'da Aç](https://img.shields.io/badge/Google_Colab-Calistir-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/DDYapayZeka/Google-Colab-Workflow/blob/main/Steppe_Upscaler_DD_YZ.ipynb)
-
-1. Yukarıdaki **Google Colab - Çalıştır** butonuna tıklayın.
-2. **Çalışma zamanı (Runtime) > Çalışma zamanı türünü değiştir > T4 GPU** seçip kaydedin.
-3. **Adım 1 (Kurulum)** hücresini çalıştırın, ardından **Adım 2 (Görsel)** veya **Adım 3 (Video)** hücresine basıp bilgisayarınızdan dosyanızı seçin.
+> **Derine Dalıyoruz: Yapay Zeka** kanalının resmi Google Colab koleksiyonu. Her aracın **kendi klasörü ve detaylı rehber sayfası** bulunur; aşağıdaki tablodan önce araç sayfasını inceleyebilir ya da tek tıkla doğrudan Colab'da açabilirsiniz.
 
 ---
 
-## 🎵 Stable Audio 3 — Metinden Müzik Üretimi
+## 📚 Colab Kataloğu
 
-Stability AI'nin **Stable Audio 3** modelini Google Colab'in **ücretsiz GPU**'sunda çalıştırır. Yazdığın metni (prompt) saniyeler içinde **44.1 kHz stereo müziğe** çevirir. Kendi bilgisayarında GPU olmasına gerek yok.
-
-| Özellik | Değer |
-|---|---|
-| Model | `stabilityai/stable-audio-3-small-music` (568M) |
-| Çıktı | 44.1 kHz stereo WAV / MP3 |
-| Süre | 384 saniyeye kadar |
-| Donanım | Colab ücretsiz T4 GPU yeterli |
-| Maliyet | 0 TL |
-
-### 📺 Video anlatım
-
-Bu notebook'un adım adım kullanımını şu videoda anlattım 👇
-
-[![Video'yu İzle](https://img.youtube.com/vi/GXMSZlWhkjk/hqdefault.jpg)](https://youtu.be/GXMSZlWhkjk)
-
-🔗 **YouTube:** https://youtu.be/GXMSZlWhkjk
+| Araç | Kategori | Ne Yapar? | Token / Gereksinim | Araç Sayfası | Colab'da Aç |
+|---|---|---|---|---|---|
+| **🌾 Steppe AI Upscaler** | Görsel & Video | Tek adımda **2x / 4x görsel büyütme** ve **2x çözünürlük + 2x FPS video upscale** (FLUX.2 & Wan 2.1 VAE) | Token / Drive gerekmez (T4 GPU) | [📖 Detay Sayfası](steppe-upscaler/) | [![Colab](https://img.shields.io/badge/Colab-Ac-F9AB00?style=flat-square&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/DDYapayZeka/Google-Colab-Workflow/blob/main/steppe-upscaler/Steppe_Upscaler_DD_YZ.ipynb) |
+| **🎵 Stable Audio 3** | Müzik / Ses | Stability AI **Stable Audio 3** ile metinden **44.1 kHz stereo müzik** üretimi ([📺 Video](https://youtu.be/GXMSZlWhkjk)) | Ücretsiz HF Token (T4 GPU) | [📖 Detay Sayfası](stable-audio-3/) | [![Colab](https://img.shields.io/badge/Colab-Ac-F9AB00?style=flat-square&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/DDYapayZeka/Google-Colab-Workflow/blob/main/stable-audio-3/Stable_Audio_3_DD_YZ.ipynb) |
 
 ---
 
-### 🚀 Nasıl çalıştırılır?
+## 🗂️ Klasör Yapısı
 
-[![Google Colab'da Aç](https://img.shields.io/badge/Google_Colab-Calistir-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/DDYapayZeka/Google-Colab-Workflow/blob/main/Stable_Audio_3_DD_YZ.ipynb)
+Her araç kendi klasöründe bağımsız olarak tutulur:
 
-Stable Audio 3 modelleri **gated** (erişim izni gerekiyor). Ücretsiz ama onay şart:
+```text
+Google-Colab-Workflow/
+├── README.md                              ← Bu ana katalog sayfası
+├── steppe-upscaler/
+│   ├── README.md                          ← Steppe AI model/araç sayfası ve parametre rehberi
+│   └── Steppe_Upscaler_DD_YZ.ipynb        ← Steppe AI Colab notebook
+└── stable-audio-3/
+    ├── README.md                          ← Stable Audio 3 model/araç sayfası, video ve kurulum
+    └── Stable_Audio_3_DD_YZ.ipynb         ← Stable Audio 3 Colab notebook
+```
 
-1. **Lisansı kabul et:** https://huggingface.co/stabilityai/stable-audio-3-small-music
-   sayfasına git, **"Agree and access repository"** butonuna bas.
-2. **Token oluştur:** https://huggingface.co/settings/tokens adresinden **Read** yetkili
-   bir token üret. Colab'de soldaki **anahtar ikonuna** (Secrets) tıkla,
-   `HF_TOKEN` adıyla yapıştır ve **Notebook access**'i aç.
-3. **Runtime > Change runtime type > T4 GPU** seç ve hücreleri sırayla çalıştır.
-
-> 💡 İpucu: İyi sonuç için prompt'u İngilizce yaz. Kalıp:
-> `[tür] + [enstrümanlar] + [ruh hali] + [tempo/BPM] + [kayıt dokusu]`
-> Örnek: `warm lo-fi hip hop beat, mellow rhodes chords, soft vinyl crackle, 85 BPM`
-
-### 🔧 Sorun giderme
-
-| Hata | Çözüm |
-|---|---|
-| `401 / GatedRepoError` | Model sayfasında lisansı kabul et; token READ + gated erişimli olsun |
-| `cannot import name 'T5GemmaEncoderModel'` | `pip install -U "transformers>=4.53"` sonra **Restart session** |
-| `CUDA out of memory` | `SECONDS` ve `STEPS` düşür; `small-music` modelini kullan; Runtime restart |
-| `No module named 'stable_audio_tools'` | 2. hücreyi tekrar çalıştır, sonra Restart session |
-| Çıktı sessiz/boş | `CFG` değerini 6-8 arası tut, `STEPS`>=50 yap, prompt'u zenginleştir |
-| flash-attn uyarısı | Zararsız; PyTorch SDPA'ya düşer |
+> ℹ️ *Not: Ana dizindeki `Stable_Audio_3_DD_YZ.ipynb` dosyası, önceki YouTube video açıklamasındaki doğrudan Colab linkinin kırılmaması için uyumluluk amacıyla korunmaktadır.*
 
 ---
 
-## 📜 Lisans ve ticari kullanım
+## 📜 Lisans
 
-Üretilen sesler **Stability AI Community License** kapsamındadır.
-Kişisel kullanım ve yıllık geliri 1 milyon doların altındaki kurumlar için ücretsizdir.
-Videolarında kullanmadan önce kendi durumun için lisansı kontrol et:
-https://huggingface.co/stabilityai/stable-audio-3-small-music (LICENSE.md)
-
-Bu depodaki notebook'lar (yapıştırma kodu) **MIT lisanslı**dır — istediğin gibi kullan, dağıt, değiştir.
+Bu depodaki notebook'lar (yapıştırma kodu) **MIT lisanslı**dır — istediğin gibi kullanabilir, paylaşabilir ve geliştirebilirsin. Her modelin kendi kullanım lisansı ilgili klasördeki `README.md` sayfasında belirtilmiştir.
 
 ---
 
-## 📬 İletişim
+## 📬 İletişim ve Topluluk
 
-Takıldığın yer olursa **video altına yorum bırak** ya da GitHub'da **issue aç** — ikisine de bakıyorum.
-
-✉️ divingdeep.ai.tr@gmail.com
-
----
-
-*Derine Dalıyoruz: Yapay Zeka — Sansursuz, lokal, ücretsiz yapay zeka iş akışları*
+- 📺 **YouTube:** [Derine Dalıyoruz: Yapay Zeka](https://www.youtube.com/@derinedaliyoruzyapayzeka) *(Her Cuma saat 19:00'da güncel yapay zeka haberleri ve rehberler)*
+- 💬 Takıldığın yer olursa video altına yorum bırak ya da bu repoda **Issue** aç.
+- ✉️ **E-posta:** divingdeep.ai.tr@gmail.com
