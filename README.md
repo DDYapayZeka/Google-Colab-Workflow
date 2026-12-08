@@ -15,6 +15,29 @@
 | Notebook | Açıklama |
 |---|---|
 | [`Stable_Audio_3_DD_YZ.ipynb`](Stable_Audio_3_DD_YZ.ipynb) | Stability AI **Stable Audio 3** ile metinden müzik üretimi (ücretsiz T4 GPU) |
+| [`Steppe_Upscaler_DD_YZ.ipynb`](Steppe_Upscaler_DD_YZ.ipynb) | **Steppe AI** ile tek adımda 2x / 4x görsel büyütme ve 2x çözünürlük + 2x FPS video upscale (ücretsiz T4 GPU, token gerekmez) |
+
+---
+
+## 🌾 Steppe AI — 2x / 4x Görsel & Video Upscaler
+
+**[ComfyUI-Steppe](https://github.com/tensorforger/ComfyUI-Steppe)** üretken latent upscaler modelini ComfyUI veya Google Drive bağlantısı gerekmeden doğrudan Google Colab'in **ücretsiz T4 GPU**'sunda çalıştırır. Bilgisayarınızdan görsel veya videonuzu seçip tek tıkla 2x/4x büyütebilir, videolarda hem çözünürlüğü hem FPS'yi 2 katına çıkarabilirsiniz.
+
+| Özellik | Değer |
+|---|---|
+| Modeller | `Steppe-Flux.2` (200M / 20M) + `Steppe-Wan2.1` (200M / 20M) |
+| Görsel Çıktı | 2x veya 4x (zincirli 2x → 2x) kayıpsız PNG + Önce/Sonra karşılaştırma |
+| Video Çıktı | 2x çözünürlük ve/veya 2x FPS MP4 (orijinal ses korunur) |
+| Token / Drive | Gerekmez (tüm modeller açık lisanslı, doğrudan bilgisayardan yükle & indir) |
+| Donanım | Colab ücretsiz T4 GPU yeterli |
+
+### 🚀 Nasıl çalıştırılır?
+
+[![Google Colab'da Aç](https://img.shields.io/badge/Google_Colab-Calistir-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/DDYapayZeka/Google-Colab-Workflow/blob/main/Steppe_Upscaler_DD_YZ.ipynb)
+
+1. Yukarıdaki **Google Colab - Çalıştır** butonuna tıklayın.
+2. **Çalışma zamanı (Runtime) > Çalışma zamanı türünü değiştir > T4 GPU** seçip kaydedin.
+3. **Adım 1 (Kurulum)** hücresini çalıştırın, ardından **Adım 2 (Görsel)** veya **Adım 3 (Video)** hücresine basıp bilgisayarınızdan dosyanızı seçin.
 
 ---
 
