@@ -28,6 +28,22 @@
 
 ---
 
+## 🧭 İlk Kez mi Kullanıyorsun? (Nereye Tıklayacağım?)
+
+Daha önce hiç Google Colab veya GitHub kullanmadıysan endişelenme — bilgisayarına hiçbir program kurmadan **4 basit adımda** çalıştırabilirsin:
+
+1. **Colab'ı Aç:** Yukarıdaki tablodan kullanmak istediğin aracın sağındaki turuncu **`Colab | Aç`** butonuna tıkla *(önce detaylarını okumak istersen **`📖 Detay Sayfası`** linkine tıklayabilirsin)*.
+2. **Google Hesabınla Giriş Yap:** Açılan Google Colab sayfasında sağ üstten Gmail hesabınla oturum aç *(tamamen ücretsizdir)*.
+3. **Ücretsiz GPU'yu (Ekran Kartını) Aç:** Colab'ın üst menüsünden şu yolu izle:
+   > **`Çalışma zamanı (Runtime)` → `Çalışma zamanı türünü değiştir (Change runtime type)` → `T4 GPU`** seç → **`Kaydet`**
+4. **Sırayla `▶` (Oynat) Butonlarına Bas:** Sayfadaki adımların (Adım 1, Adım 2...) solundaki **`▶`** butonlarına yukarıdan aşağıya sırayla tıkla.
+   - İlk çalıştırmada *"Uyarı: Bu not defteri Google tarafından oluşturulmadı"* penceresi çıkarsa **`Yine de çalıştır (Run anyway)`** butonuna bas.
+   - İlk hücre (Kurulum) 1–2 dakika sürer; bitince yanındaki dönen simge yeşil tik (✅) olur, sonra bir sonraki adıma geçebilirsin.
+
+> 💡 **Kısa İpucu:** İşin bittiğinde ücretsiz GPU kotanı boşa harcamamak için üst menüden **`Çalışma zamanı → Bağlantıyı kes ve çalışma zamanını sil`** diyerek oturumu kapatabilirsin.
+
+---
+
 ## 🗂️ Klasör Yapısı
 
 Her araç kendi klasöründe bağımsız olarak tutulur:
